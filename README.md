@@ -1,1 +1,1 @@
-Hi! This is Daffa Ihsan Zaidan's portfolio.
+Welcome to KenalCP
